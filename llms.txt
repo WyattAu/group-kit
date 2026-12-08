@@ -1,10 +1,10 @@
 # group-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Multi-entity consolidation: intercompany matching that surfaces instead of guessing. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [group-kit](https://docs.rs/group-kit): v?, 
+- [group-kit](https://docs.rs/group-kit): v0.2.4, Multi-entity consolidation: intercompany matching that surfaces instead of guessing
 
 ## Docs
 
