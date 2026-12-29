@@ -5,6 +5,13 @@ Changelog](https://keepachangelog.com/); versions follow [semver](https://semver
 
 ## [Unreleased]
 
+## [0.2.5] - 2026-12-27
+
+### Changed
+
+- double-entry =0.1.2 + report-kit =0.2.4 (money-family pin train; unblocks estate-integration PR #6 chain).
+
+
 ## [0.2.3] - 2026-10-27
 
 ### Changed
